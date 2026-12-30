@@ -186,8 +186,9 @@ const assets={"walthamCraft":"assets/images/waltham-craft.jpg", "aignerProduct":
     assets.jacquesHero=URL.createObjectURL(blob);prepareHeroNeighbours();if(pendingHeroIndex===4)showHero(4);
   });
   parent.postMessage({type:'jdm-load-jacques-hero'},'*');
+  const pageLoading=()=>document.documentElement.classList.contains('is-loading');
   function advanceHero(time){
-    if(lastHeroTick!==null&&!heroPaused&&!heroDrag&&!heroSettling&&heroVisible&&!document.hidden){
+    if(lastHeroTick!==null&&!pageLoading()&&!heroPaused&&!heroDrag&&!heroSettling&&heroVisible&&!document.hidden){
       slideElapsed+=time-lastHeroTick;
       if(slideElapsed>=slideDuration)showHero(heroIndex+1,false);
       hero.style.setProperty('--hero-progress',String(Math.min(slideElapsed/slideDuration,1)));
@@ -515,6 +516,7 @@ const assets={"walthamCraft":"assets/images/waltham-craft.jpg", "aignerProduct":
     el.textContent=countLabel(el,0);countJobs.set(el,requestAnimationFrame(step));
   }
   function updateCompanyMotion(){
+    if(pageLoading())return;
     for(const el of companyReveals){
       if(el.classList.contains('is-revealed'))continue;
       const rect=el.getBoundingClientRect(),top=viewport.top+rect.top;
