@@ -310,7 +310,7 @@ const assets={"walthamCraft":"assets/images/waltham-craft.jpg", "aignerProduct":
     syncBrandVideo();
     if(announce)$('#brand-live').textContent=`${item.name}. ${item.categories[categoryIndex]}. ${brands[brandIndex].name==='ROAMER'&&viewIndex===0?'ROAMER Odeon watch film':item.alts[viewIndex]}`;
   }
-  function showBrand(index,world=false){brandIndex=(index+brands.length)%brands.length;categoryIndex=0;viewIndex=world&¤tCategoryViews().length>1?currentCategoryViews()[1]:currentCategoryViews()[0];renderBrand();}
+  function showBrand(index,world=false){brandIndex=(index+brands.length)%brands.length;categoryIndex=0;viewIndex=world&&currentCategoryViews().length>1?currentCategoryViews()[1]:currentCategoryViews()[0];renderBrand();}
   $$('[data-brand]').forEach(el=>{
     el.addEventListener('click',()=>showBrand(+el.dataset.brand));
     el.addEventListener('keydown',event=>{
