@@ -1,0 +1,1944 @@
+{
+  "images": {
+    "assets/images/aigner-eyewear-2.jpg": {
+      "source": "assets/images/aigner-eyewear-2.jpg",
+      "width": 2400,
+      "height": 1600,
+      "variants": [
+        {
+          "url": "assets/images/aigner-eyewear-2-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/aigner-eyewear-2-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/aigner-eyewear-2-1600w.jpg",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/aigner-eyewear-2.jpg",
+          "width": 2400
+        }
+      ]
+    },
+    "assets/images/aigner-eyewear-3.jpg": {
+      "source": "assets/images/aigner-eyewear-3.jpg",
+      "width": 2400,
+      "height": 1600,
+      "variants": [
+        {
+          "url": "assets/images/aigner-eyewear-3-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/aigner-eyewear-3-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/aigner-eyewear-3-1600w.jpg",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/aigner-eyewear-3.jpg",
+          "width": 2400
+        }
+      ]
+    },
+    "assets/images/aigner-accessories.jpg": {
+      "source": "assets/images/aigner-accessories.jpg",
+      "width": 2400,
+      "height": 1792,
+      "variants": [
+        {
+          "url": "assets/images/aigner-accessories-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/aigner-accessories-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/aigner-accessories-1600w.jpg",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/aigner-accessories.jpg",
+          "width": 2400
+        }
+      ]
+    },
+    "assets/images/aigner-accessories-2.jpg": {
+      "source": "assets/images/aigner-accessories-2.jpg",
+      "width": 2400,
+      "height": 1792,
+      "variants": [
+        {
+          "url": "assets/images/aigner-accessories-2-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/aigner-accessories-2-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/aigner-accessories-2-1600w.jpg",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/aigner-accessories-2.jpg",
+          "width": 2400
+        }
+      ]
+    },
+    "assets/images/aigner-hero-poster.jpg": {
+      "source": "assets/images/aigner-hero-poster.jpg",
+      "width": 1000,
+      "height": 838,
+      "variants": [
+        {
+          "url": "assets/images/aigner-hero-poster-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/aigner-hero-poster-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/aigner-hero-poster.jpg",
+          "width": 1000
+        }
+      ]
+    },
+    "assets/images/aigner-eyewear-4.jpg": {
+      "source": "assets/images/aigner-eyewear-4.jpg",
+      "width": 2400,
+      "height": 1600,
+      "variants": [
+        {
+          "url": "assets/images/aigner-eyewear-4-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/aigner-eyewear-4-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/aigner-eyewear-4-1600w.jpg",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/aigner-eyewear-4.jpg",
+          "width": 2400
+        }
+      ]
+    },
+    "assets/images/aigner-eyewear.jpg": {
+      "source": "assets/images/aigner-eyewear.jpg",
+      "width": 2400,
+      "height": 1600,
+      "variants": [
+        {
+          "url": "assets/images/aigner-eyewear-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/aigner-eyewear-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/aigner-eyewear-1600w.jpg",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/aigner-eyewear.jpg",
+          "width": 2400
+        }
+      ]
+    },
+    "assets/images/aigner-jewellery-2.jpg": {
+      "source": "assets/images/aigner-jewellery-2.jpg",
+      "width": 2400,
+      "height": 1600,
+      "variants": [
+        {
+          "url": "assets/images/aigner-jewellery-2-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/aigner-jewellery-2-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/aigner-jewellery-2-1600w.jpg",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/aigner-jewellery-2.jpg",
+          "width": 2400
+        }
+      ]
+    },
+    "assets/images/aigner-jewellery-3.jpg": {
+      "source": "assets/images/aigner-jewellery-3.jpg",
+      "width": 2400,
+      "height": 1600,
+      "variants": [
+        {
+          "url": "assets/images/aigner-jewellery-3-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/aigner-jewellery-3-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/aigner-jewellery-3-1600w.jpg",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/aigner-jewellery-3.jpg",
+          "width": 2400
+        }
+      ]
+    },
+    "assets/images/aigner-jewellery-4.jpg": {
+      "source": "assets/images/aigner-jewellery-4.jpg",
+      "width": 2400,
+      "height": 1600,
+      "variants": [
+        {
+          "url": "assets/images/aigner-jewellery-4-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/aigner-jewellery-4-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/aigner-jewellery-4-1600w.jpg",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/aigner-jewellery-4.jpg",
+          "width": 2400
+        }
+      ]
+    },
+    "assets/images/aigner-jewellery.jpg": {
+      "source": "assets/images/aigner-jewellery.jpg",
+      "width": 2400,
+      "height": 1600,
+      "variants": [
+        {
+          "url": "assets/images/aigner-jewellery-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/aigner-jewellery-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/aigner-jewellery-1600w.jpg",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/aigner-jewellery.jpg",
+          "width": 2400
+        }
+      ]
+    },
+    "assets/images/aigner-portrait.png": {
+      "source": "assets/images/aigner-portrait.png",
+      "width": 1814,
+      "height": 1556,
+      "variants": [
+        {
+          "url": "assets/images/aigner-portrait-480w.png",
+          "width": 480
+        },
+        {
+          "url": "assets/images/aigner-portrait-960w.png",
+          "width": 960
+        },
+        {
+          "url": "assets/images/aigner-portrait-1600w.png",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/aigner-portrait.png",
+          "width": 1814
+        }
+      ]
+    },
+    "assets/images/aigner-product.jpg": {
+      "source": "assets/images/aigner-product.jpg",
+      "width": 1080,
+      "height": 1440,
+      "variants": [
+        {
+          "url": "assets/images/aigner-product-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/aigner-product-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/aigner-product.jpg",
+          "width": 1080
+        }
+      ]
+    },
+    "assets/images/aigner-watch-lifestyle.jpg": {
+      "source": "assets/images/aigner-watch-lifestyle.jpg",
+      "width": 3600,
+      "height": 2400,
+      "variants": [
+        {
+          "url": "assets/images/aigner-watch-lifestyle-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/aigner-watch-lifestyle-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/aigner-watch-lifestyle-1600w.jpg",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/aigner-watch-lifestyle-2400w.jpg",
+          "width": 2400
+        },
+        {
+          "url": "assets/images/aigner-watch-lifestyle.jpg",
+          "width": 3600
+        }
+      ]
+    },
+    "assets/images/aigner-watch-product.jpg": {
+      "source": "assets/images/aigner-watch-product.jpg",
+      "width": 2400,
+      "height": 1792,
+      "variants": [
+        {
+          "url": "assets/images/aigner-watch-product-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/aigner-watch-product-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/aigner-watch-product-1600w.jpg",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/aigner-watch-product.jpg",
+          "width": 2400
+        }
+      ]
+    },
+    "assets/images/aigner-watch-isernia.jpg": {
+      "source": "assets/images/aigner-watch-isernia.jpg",
+      "width": 3619,
+      "height": 2600,
+      "variants": [
+        {
+          "url": "assets/images/aigner-watch-isernia-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/aigner-watch-isernia-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/aigner-watch-isernia-1600w.jpg",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/aigner-watch-isernia-2400w.jpg",
+          "width": 2400
+        },
+        {
+          "url": "assets/images/aigner-watch-isernia.jpg",
+          "width": 3619
+        }
+      ]
+    },
+    "assets/images/editorial-aigner-portrait.webp": {
+      "source": "assets/images/editorial-aigner-portrait.webp",
+      "width": 477,
+      "height": 507,
+      "variants": [
+        {
+          "url": "assets/images/editorial-aigner-portrait.webp",
+          "width": 477
+        }
+      ]
+    },
+    "assets/images/editorial-aigner-product.webp": {
+      "source": "assets/images/editorial-aigner-product.webp",
+      "width": 479,
+      "height": 508,
+      "variants": [
+        {
+          "url": "assets/images/editorial-aigner-product.webp",
+          "width": 479
+        }
+      ]
+    },
+    "assets/images/editorial-gstar-portrait.webp": {
+      "source": "assets/images/editorial-gstar-portrait.webp",
+      "width": 470,
+      "height": 508,
+      "variants": [
+        {
+          "url": "assets/images/editorial-gstar-portrait.webp",
+          "width": 470
+        }
+      ]
+    },
+    "assets/images/craft-poster.jpg": {
+      "source": "assets/images/craft-poster.jpg",
+      "width": 960,
+      "height": 540,
+      "variants": [
+        {
+          "url": "assets/images/craft-poster-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/craft-poster.jpg",
+          "width": 960
+        }
+      ]
+    },
+    "assets/images/editorial-gstar.webp": {
+      "source": "assets/images/editorial-gstar.webp",
+      "width": 470,
+      "height": 508,
+      "variants": [
+        {
+          "url": "assets/images/editorial-gstar.webp",
+          "width": 470
+        }
+      ]
+    },
+    "assets/images/editorial-jacques.webp": {
+      "source": "assets/images/editorial-jacques.webp",
+      "width": 479,
+      "height": 509,
+      "variants": [
+        {
+          "url": "assets/images/editorial-jacques.webp",
+          "width": 479
+        }
+      ]
+    },
+    "assets/images/building-photo.jpg": {
+      "source": "assets/images/building-photo.jpg",
+      "width": 5616,
+      "height": 3744,
+      "variants": [
+        {
+          "url": "assets/images/building-photo-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/building-photo-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/building-photo-1600w.jpg",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/building-photo-2400w.jpg",
+          "width": 2400
+        },
+        {
+          "url": "assets/images/building-photo.jpg",
+          "width": 5616
+        }
+      ]
+    },
+    "assets/images/editorial-jdm-adventure.webp": {
+      "source": "assets/images/editorial-jdm-adventure.webp",
+      "width": 481,
+      "height": 508,
+      "variants": [
+        {
+          "url": "assets/images/editorial-jdm-adventure-480w.png",
+          "width": 480
+        },
+        {
+          "url": "assets/images/editorial-jdm-adventure.webp",
+          "width": 481
+        }
+      ]
+    },
+    "assets/images/editorial-roamer-components.avif": {
+      "source": "assets/images/editorial-roamer-components.avif",
+      "width": null,
+      "height": null,
+      "variants": [
+        {
+          "url": "assets/images/editorial-roamer-components.avif",
+          "width": 0
+        }
+      ]
+    },
+    "assets/images/editorial-roamer-hands.avif": {
+      "source": "assets/images/editorial-roamer-hands.avif",
+      "width": null,
+      "height": null,
+      "variants": [
+        {
+          "url": "assets/images/editorial-roamer-hands.avif",
+          "width": 0
+        }
+      ]
+    },
+    "assets/images/editorial-jdm-watch.webp": {
+      "source": "assets/images/editorial-jdm-watch.webp",
+      "width": 1000,
+      "height": 674,
+      "variants": [
+        {
+          "url": "assets/images/editorial-jdm-watch-480w.png",
+          "width": 480
+        },
+        {
+          "url": "assets/images/editorial-jdm-watch-960w.png",
+          "width": 960
+        },
+        {
+          "url": "assets/images/editorial-jdm-watch.webp",
+          "width": 1000
+        }
+      ]
+    },
+    "assets/images/editorial-header-logo.jpg": {
+      "source": "assets/images/editorial-header-logo.jpg",
+      "width": 1887,
+      "height": 969,
+      "variants": [
+        {
+          "url": "assets/images/editorial-header-logo-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/editorial-header-logo-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/editorial-header-logo-1600w.jpg",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/editorial-header-logo.jpg",
+          "width": 1887
+        }
+      ]
+    },
+    "assets/images/editorial-waltham-craft.webp": {
+      "source": "assets/images/editorial-waltham-craft.webp",
+      "width": 1000,
+      "height": 675,
+      "variants": [
+        {
+          "url": "assets/images/editorial-waltham-craft-480w.png",
+          "width": 480
+        },
+        {
+          "url": "assets/images/editorial-waltham-craft-960w.png",
+          "width": 960
+        },
+        {
+          "url": "assets/images/editorial-waltham-craft.webp",
+          "width": 1000
+        }
+      ]
+    },
+    "assets/images/gstar-jewellery.png": {
+      "source": "assets/images/gstar-jewellery.png",
+      "width": 1032,
+      "height": 964,
+      "variants": [
+        {
+          "url": "assets/images/gstar-jewellery-480w.png",
+          "width": 480
+        },
+        {
+          "url": "assets/images/gstar-jewellery-960w.png",
+          "width": 960
+        },
+        {
+          "url": "assets/images/gstar-jewellery.png",
+          "width": 1032
+        }
+      ]
+    },
+    "assets/images/gstar-portrait.png": {
+      "source": "assets/images/gstar-portrait.png",
+      "width": 1169,
+      "height": 894,
+      "variants": [
+        {
+          "url": "assets/images/gstar-portrait-480w.png",
+          "width": 480
+        },
+        {
+          "url": "assets/images/gstar-portrait-960w.png",
+          "width": 960
+        },
+        {
+          "url": "assets/images/gstar-portrait.png",
+          "width": 1169
+        }
+      ]
+    },
+    "assets/images/hero-macro.avif": {
+      "source": "assets/images/hero-macro.avif",
+      "width": null,
+      "height": null,
+      "variants": [
+        {
+          "url": "assets/images/hero-macro.avif",
+          "width": 0
+        }
+      ]
+    },
+    "assets/images/gstar-hero.jpg": {
+      "source": "assets/images/gstar-hero.jpg",
+      "width": 2560,
+      "height": 1080,
+      "variants": [
+        {
+          "url": "assets/images/gstar-hero-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/gstar-hero-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/gstar-hero-1600w.jpg",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/gstar-hero-2400w.jpg",
+          "width": 2400
+        },
+        {
+          "url": "assets/images/gstar-hero.jpg",
+          "width": 2560
+        }
+      ]
+    },
+    "assets/images/jacques-portrait.webp": {
+      "source": "assets/images/jacques-portrait.webp",
+      "width": 480,
+      "height": 508,
+      "variants": [
+        {
+          "url": "assets/images/jacques-portrait.webp",
+          "width": 480
+        }
+      ]
+    },
+    "assets/images/far-east-photo.jpg": {
+      "source": "assets/images/far-east-photo.jpg",
+      "width": 3509,
+      "height": 4000,
+      "variants": [
+        {
+          "url": "assets/images/far-east-photo-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/far-east-photo-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/far-east-photo-1600w.jpg",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/far-east-photo-2400w.jpg",
+          "width": 2400
+        },
+        {
+          "url": "assets/images/far-east-photo.jpg",
+          "width": 3509
+        }
+      ]
+    },
+    "assets/images/jacques-watch-1.jpg": {
+      "source": "assets/images/jacques-watch-1.jpg",
+      "width": 2400,
+      "height": 1600,
+      "variants": [
+        {
+          "url": "assets/images/jacques-watch-1-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/jacques-watch-1-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/jacques-watch-1-1600w.jpg",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/jacques-watch-1.jpg",
+          "width": 2400
+        }
+      ]
+    },
+    "assets/images/gstar.jpg": {
+      "source": "assets/images/gstar.jpg",
+      "width": 5504,
+      "height": 3072,
+      "variants": [
+        {
+          "url": "assets/images/gstar-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/gstar-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/gstar-1600w.jpg",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/gstar-2400w.jpg",
+          "width": 2400
+        },
+        {
+          "url": "assets/images/gstar.jpg",
+          "width": 5504
+        }
+      ]
+    },
+    "assets/images/jacques-watch-2.jpg": {
+      "source": "assets/images/jacques-watch-2.jpg",
+      "width": 2400,
+      "height": 1600,
+      "variants": [
+        {
+          "url": "assets/images/jacques-watch-2-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/jacques-watch-2-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/jacques-watch-2-1600w.jpg",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/jacques-watch-2.jpg",
+          "width": 2400
+        }
+      ]
+    },
+    "assets/images/jacques-header-photo.jpg": {
+      "source": "assets/images/jacques-header-photo.jpg",
+      "width": 3840,
+      "height": 2992,
+      "variants": [
+        {
+          "url": "assets/images/jacques-header-photo-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/jacques-header-photo-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/jacques-header-photo-1600w.jpg",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/jacques-header-photo-2400w.jpg",
+          "width": 2400
+        },
+        {
+          "url": "assets/images/jacques-header-photo.jpg",
+          "width": 3840
+        }
+      ]
+    },
+    "assets/images/jacques.jpg": {
+      "source": "assets/images/jacques.jpg",
+      "width": 1080,
+      "height": 1350,
+      "variants": [
+        {
+          "url": "assets/images/jacques-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/jacques-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/jacques.jpg",
+          "width": 1080
+        }
+      ]
+    },
+    "assets/images/jacques-watch-3.jpg": {
+      "source": "assets/images/jacques-watch-3.jpg",
+      "width": 2400,
+      "height": 1600,
+      "variants": [
+        {
+          "url": "assets/images/jacques-watch-3-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/jacques-watch-3-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/jacques-watch-3-1600w.jpg",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/jacques-watch-3.jpg",
+          "width": 2400
+        }
+      ]
+    },
+    "assets/images/jacques-watch-4.jpg": {
+      "source": "assets/images/jacques-watch-4.jpg",
+      "width": 2400,
+      "height": 1600,
+      "variants": [
+        {
+          "url": "assets/images/jacques-watch-4-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/jacques-watch-4-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/jacques-watch-4-1600w.jpg",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/jacques-watch-4.jpg",
+          "width": 2400
+        }
+      ]
+    },
+    "assets/images/jdm-swiss-group-logo.png": {
+      "source": "assets/images/jdm-swiss-group-logo.png",
+      "width": 2116,
+      "height": 1215,
+      "variants": [
+        {
+          "url": "assets/images/jdm-swiss-group-logo-480w.png",
+          "width": 480
+        },
+        {
+          "url": "assets/images/jdm-swiss-group-logo-960w.png",
+          "width": 960
+        },
+        {
+          "url": "assets/images/jdm-swiss-group-logo-1600w.png",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/jdm-swiss-group-logo.png",
+          "width": 2116
+        }
+      ]
+    },
+    "assets/images/jdm-watch-3.jpg": {
+      "source": "assets/images/jdm-watch-3.jpg",
+      "width": 2400,
+      "height": 1792,
+      "variants": [
+        {
+          "url": "assets/images/jdm-watch-3-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/jdm-watch-3-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/jdm-watch-3-1600w.jpg",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/jdm-watch-3.jpg",
+          "width": 2400
+        }
+      ]
+    },
+    "assets/images/jdm-watch-2.jpg": {
+      "source": "assets/images/jdm-watch-2.jpg",
+      "width": 2400,
+      "height": 3164,
+      "variants": [
+        {
+          "url": "assets/images/jdm-watch-2-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/jdm-watch-2-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/jdm-watch-2-1600w.jpg",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/jdm-watch-2.jpg",
+          "width": 2400
+        }
+      ]
+    },
+    "assets/images/roamer-eleganza-detail.avif": {
+      "source": "assets/images/roamer-eleganza-detail.avif",
+      "width": null,
+      "height": null,
+      "variants": [
+        {
+          "url": "assets/images/roamer-eleganza-detail.avif",
+          "width": 0
+        }
+      ]
+    },
+    "assets/images/movement-photo.jpg": {
+      "source": "assets/images/movement-photo.jpg",
+      "width": 3000,
+      "height": 1688,
+      "variants": [
+        {
+          "url": "assets/images/movement-photo-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/movement-photo-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/movement-photo-1600w.jpg",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/movement-photo-2400w.jpg",
+          "width": 2400
+        },
+        {
+          "url": "assets/images/movement-photo.jpg",
+          "width": 3000
+        }
+      ]
+    },
+    "assets/images/roamer-eleganza-portrait.avif": {
+      "source": "assets/images/roamer-eleganza-portrait.avif",
+      "width": null,
+      "height": null,
+      "variants": [
+        {
+          "url": "assets/images/roamer-eleganza-portrait.avif",
+          "width": 0
+        }
+      ]
+    },
+    "assets/images/roamer-gold.avif": {
+      "source": "assets/images/roamer-gold.avif",
+      "width": null,
+      "height": null,
+      "variants": [
+        {
+          "url": "assets/images/roamer-gold.avif",
+          "width": 0
+        }
+      ]
+    },
+    "assets/images/roamer-components.jpg": {
+      "source": "assets/images/roamer-components.jpg",
+      "width": 1080,
+      "height": 1440,
+      "variants": [
+        {
+          "url": "assets/images/roamer-components-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/roamer-components-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/roamer-components.jpg",
+          "width": 1080
+        }
+      ]
+    },
+    "assets/images/jdm-watch-1.jpg": {
+      "source": "assets/images/jdm-watch-1.jpg",
+      "width": 3029,
+      "height": 2262,
+      "variants": [
+        {
+          "url": "assets/images/jdm-watch-1-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/jdm-watch-1-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/jdm-watch-1-1600w.jpg",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/jdm-watch-1-2400w.jpg",
+          "width": 2400
+        },
+        {
+          "url": "assets/images/jdm-watch-1.jpg",
+          "width": 3029
+        }
+      ]
+    },
+    "assets/images/roamer-lifestyle.avif": {
+      "source": "assets/images/roamer-lifestyle.avif",
+      "width": null,
+      "height": null,
+      "variants": [
+        {
+          "url": "assets/images/roamer-lifestyle.avif",
+          "width": 0
+        }
+      ]
+    },
+    "assets/images/roamer-product.avif": {
+      "source": "assets/images/roamer-product.avif",
+      "width": null,
+      "height": null,
+      "variants": [
+        {
+          "url": "assets/images/roamer-product.avif",
+          "width": 0
+        }
+      ]
+    },
+    "assets/images/roamer-searock-gold.avif": {
+      "source": "assets/images/roamer-searock-gold.avif",
+      "width": null,
+      "height": null,
+      "variants": [
+        {
+          "url": "assets/images/roamer-searock-gold.avif",
+          "width": 0
+        }
+      ]
+    },
+    "assets/images/waltham.webp": {
+      "source": "assets/images/waltham.webp",
+      "width": 487,
+      "height": 508,
+      "variants": [
+        {
+          "url": "assets/images/waltham-480w.png",
+          "width": 480
+        },
+        {
+          "url": "assets/images/waltham.webp",
+          "width": 487
+        }
+      ]
+    },
+    "assets/images/swiss-production-photo.jpg": {
+      "source": "assets/images/swiss-production-photo.jpg",
+      "width": 1600,
+      "height": 1600,
+      "variants": [
+        {
+          "url": "assets/images/swiss-production-photo-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/swiss-production-photo-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/swiss-production-photo.jpg",
+          "width": 1600
+        }
+      ]
+    },
+    "assets/images/roamer-hands.jpg": {
+      "source": "assets/images/roamer-hands.jpg",
+      "width": 2560,
+      "height": 1706,
+      "variants": [
+        {
+          "url": "assets/images/roamer-hands-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/roamer-hands-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/roamer-hands-1600w.jpg",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/roamer-hands-2400w.jpg",
+          "width": 2400
+        },
+        {
+          "url": "assets/images/roamer-hands.jpg",
+          "width": 2560
+        }
+      ]
+    },
+    "assets/images/waltham-craft.jpg": {
+      "source": "assets/images/waltham-craft.jpg",
+      "width": 4991,
+      "height": 3690,
+      "variants": [
+        {
+          "url": "assets/images/waltham-craft-480w.jpg",
+          "width": 480
+        },
+        {
+          "url": "assets/images/waltham-craft-960w.jpg",
+          "width": 960
+        },
+        {
+          "url": "assets/images/waltham-craft-1600w.jpg",
+          "width": 1600
+        },
+        {
+          "url": "assets/images/waltham-craft-2400w.jpg",
+          "width": 2400
+        },
+        {
+          "url": "assets/images/waltham-craft.jpg",
+          "width": 4991
+        }
+      ]
+    }
+  },
+  "responsiveKeys": {
+    "walthamCraft": [
+      {
+        "url": "assets/images/waltham-craft-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/waltham-craft-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/waltham-craft-1600w.jpg",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/waltham-craft-2400w.jpg",
+        "width": 2400
+      },
+      {
+        "url": "assets/images/waltham-craft.jpg",
+        "width": 4991
+      }
+    ],
+    "aignerProduct": [
+      {
+        "url": "assets/images/aigner-product-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/aigner-product-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/aigner-product.jpg",
+        "width": 1080
+      }
+    ],
+    "aignerPortrait": [
+      {
+        "url": "assets/images/aigner-portrait-480w.png",
+        "width": 480
+      },
+      {
+        "url": "assets/images/aigner-portrait-960w.png",
+        "width": 960
+      },
+      {
+        "url": "assets/images/aigner-portrait-1600w.png",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/aigner-portrait.png",
+        "width": 1814
+      }
+    ],
+    "jacques": [
+      {
+        "url": "assets/images/jacques-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/jacques-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/jacques.jpg",
+        "width": 1080
+      }
+    ],
+    "jacquesPortrait": [
+      {
+        "url": "assets/images/jacques-portrait.webp",
+        "width": 480
+      }
+    ],
+    "waltham": [
+      {
+        "url": "assets/images/waltham-480w.png",
+        "width": 480
+      },
+      {
+        "url": "assets/images/waltham.webp",
+        "width": 487
+      }
+    ],
+    "gstar": [
+      {
+        "url": "assets/images/gstar-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/gstar-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/gstar-1600w.jpg",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/gstar-2400w.jpg",
+        "width": 2400
+      },
+      {
+        "url": "assets/images/gstar.jpg",
+        "width": 5504
+      }
+    ],
+    "gstarPortrait": [
+      {
+        "url": "assets/images/gstar-portrait-480w.png",
+        "width": 480
+      },
+      {
+        "url": "assets/images/gstar-portrait-960w.png",
+        "width": 960
+      },
+      {
+        "url": "assets/images/gstar-portrait.png",
+        "width": 1169
+      }
+    ],
+    "heroMacro": [
+      {
+        "url": "assets/images/hero-macro.avif",
+        "width": 0
+      }
+    ],
+    "roamerProduct": [
+      {
+        "url": "assets/images/roamer-product.avif",
+        "width": 0
+      }
+    ],
+    "roamerLifestyle": [
+      {
+        "url": "assets/images/roamer-lifestyle.avif",
+        "width": 0
+      }
+    ],
+    "roamerGold": [
+      {
+        "url": "assets/images/roamer-gold.avif",
+        "width": 0
+      }
+    ],
+    "roamerHands": [
+      {
+        "url": "assets/images/roamer-hands-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/roamer-hands-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/roamer-hands-1600w.jpg",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/roamer-hands-2400w.jpg",
+        "width": 2400
+      },
+      {
+        "url": "assets/images/roamer-hands.jpg",
+        "width": 2560
+      }
+    ],
+    "roamerComponents": [
+      {
+        "url": "assets/images/roamer-components-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/roamer-components-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/roamer-components.jpg",
+        "width": 1080
+      }
+    ],
+    "roamerEleganzaDetail": [
+      {
+        "url": "assets/images/roamer-eleganza-detail.avif",
+        "width": 0
+      }
+    ],
+    "roamerEleganzaPortrait": [
+      {
+        "url": "assets/images/roamer-eleganza-portrait.avif",
+        "width": 0
+      }
+    ],
+    "roamerSearockGold": [
+      {
+        "url": "assets/images/roamer-searock-gold.avif",
+        "width": 0
+      }
+    ],
+    "gstarJewellery": [
+      {
+        "url": "assets/images/gstar-jewellery-480w.png",
+        "width": 480
+      },
+      {
+        "url": "assets/images/gstar-jewellery-960w.png",
+        "width": 960
+      },
+      {
+        "url": "assets/images/gstar-jewellery.png",
+        "width": 1032
+      }
+    ],
+    "gstarHero": [
+      {
+        "url": "assets/images/gstar-hero-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/gstar-hero-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/gstar-hero-1600w.jpg",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/gstar-hero-2400w.jpg",
+        "width": 2400
+      },
+      {
+        "url": "assets/images/gstar-hero.jpg",
+        "width": 2560
+      }
+    ],
+    "craftPoster": [
+      {
+        "url": "assets/images/craft-poster-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/craft-poster.jpg",
+        "width": 960
+      }
+    ],
+    "aignerHeroPoster": [
+      {
+        "url": "assets/images/aigner-hero-poster-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/aigner-hero-poster-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/aigner-hero-poster.jpg",
+        "width": 1000
+      }
+    ],
+    "logo": [
+      {
+        "url": "assets/images/jdm-swiss-group-logo-480w.png",
+        "width": 480
+      },
+      {
+        "url": "assets/images/jdm-swiss-group-logo-960w.png",
+        "width": 960
+      },
+      {
+        "url": "assets/images/jdm-swiss-group-logo-1600w.png",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/jdm-swiss-group-logo.png",
+        "width": 2116
+      }
+    ],
+    "jacquesWatch1": [
+      {
+        "url": "assets/images/jacques-watch-1-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/jacques-watch-1-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/jacques-watch-1-1600w.jpg",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/jacques-watch-1.jpg",
+        "width": 2400
+      }
+    ],
+    "jacquesWatch2": [
+      {
+        "url": "assets/images/jacques-watch-2-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/jacques-watch-2-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/jacques-watch-2-1600w.jpg",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/jacques-watch-2.jpg",
+        "width": 2400
+      }
+    ],
+    "jacquesWatch3": [
+      {
+        "url": "assets/images/jacques-watch-3-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/jacques-watch-3-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/jacques-watch-3-1600w.jpg",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/jacques-watch-3.jpg",
+        "width": 2400
+      }
+    ],
+    "jacquesWatch4": [
+      {
+        "url": "assets/images/jacques-watch-4-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/jacques-watch-4-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/jacques-watch-4-1600w.jpg",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/jacques-watch-4.jpg",
+        "width": 2400
+      }
+    ],
+    "aignerWatchLifestyle": [
+      {
+        "url": "assets/images/aigner-watch-lifestyle-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/aigner-watch-lifestyle-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/aigner-watch-lifestyle-1600w.jpg",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/aigner-watch-lifestyle-2400w.jpg",
+        "width": 2400
+      },
+      {
+        "url": "assets/images/aigner-watch-lifestyle.jpg",
+        "width": 3600
+      }
+    ],
+    "aignerWatchProduct": [
+      {
+        "url": "assets/images/aigner-watch-product-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/aigner-watch-product-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/aigner-watch-product-1600w.jpg",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/aigner-watch-product.jpg",
+        "width": 2400
+      }
+    ],
+    "aignerJewellery": [
+      {
+        "url": "assets/images/aigner-jewellery-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/aigner-jewellery-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/aigner-jewellery-1600w.jpg",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/aigner-jewellery.jpg",
+        "width": 2400
+      }
+    ],
+    "aignerAccessories": [
+      {
+        "url": "assets/images/aigner-accessories-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/aigner-accessories-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/aigner-accessories-1600w.jpg",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/aigner-accessories.jpg",
+        "width": 2400
+      }
+    ],
+    "aignerAccessories2": [
+      {
+        "url": "assets/images/aigner-accessories-2-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/aigner-accessories-2-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/aigner-accessories-2-1600w.jpg",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/aigner-accessories-2.jpg",
+        "width": 2400
+      }
+    ],
+    "aignerJewellery2": [
+      {
+        "url": "assets/images/aigner-jewellery-2-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/aigner-jewellery-2-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/aigner-jewellery-2-1600w.jpg",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/aigner-jewellery-2.jpg",
+        "width": 2400
+      }
+    ],
+    "aignerJewellery3": [
+      {
+        "url": "assets/images/aigner-jewellery-3-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/aigner-jewellery-3-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/aigner-jewellery-3-1600w.jpg",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/aigner-jewellery-3.jpg",
+        "width": 2400
+      }
+    ],
+    "aignerJewellery4": [
+      {
+        "url": "assets/images/aigner-jewellery-4-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/aigner-jewellery-4-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/aigner-jewellery-4-1600w.jpg",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/aigner-jewellery-4.jpg",
+        "width": 2400
+      }
+    ],
+    "aignerWatchIsernia": [
+      {
+        "url": "assets/images/aigner-watch-isernia-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/aigner-watch-isernia-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/aigner-watch-isernia-1600w.jpg",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/aigner-watch-isernia-2400w.jpg",
+        "width": 2400
+      },
+      {
+        "url": "assets/images/aigner-watch-isernia.jpg",
+        "width": 3619
+      }
+    ],
+    "aignerEyewear2": [
+      {
+        "url": "assets/images/aigner-eyewear-2-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/aigner-eyewear-2-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/aigner-eyewear-2-1600w.jpg",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/aigner-eyewear-2.jpg",
+        "width": 2400
+      }
+    ],
+    "aignerEyewear3": [
+      {
+        "url": "assets/images/aigner-eyewear-3-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/aigner-eyewear-3-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/aigner-eyewear-3-1600w.jpg",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/aigner-eyewear-3.jpg",
+        "width": 2400
+      }
+    ],
+    "aignerEyewear4": [
+      {
+        "url": "assets/images/aigner-eyewear-4-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/aigner-eyewear-4-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/aigner-eyewear-4-1600w.jpg",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/aigner-eyewear-4.jpg",
+        "width": 2400
+      }
+    ],
+    "aignerEyewear": [
+      {
+        "url": "assets/images/aigner-eyewear-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/aigner-eyewear-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/aigner-eyewear-1600w.jpg",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/aigner-eyewear.jpg",
+        "width": 2400
+      }
+    ],
+    "jdmWatch1": [
+      {
+        "url": "assets/images/jdm-watch-1-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/jdm-watch-1-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/jdm-watch-1-1600w.jpg",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/jdm-watch-1-2400w.jpg",
+        "width": 2400
+      },
+      {
+        "url": "assets/images/jdm-watch-1.jpg",
+        "width": 3029
+      }
+    ],
+    "jdmWatch2": [
+      {
+        "url": "assets/images/jdm-watch-2-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/jdm-watch-2-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/jdm-watch-2-1600w.jpg",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/jdm-watch-2.jpg",
+        "width": 2400
+      }
+    ],
+    "jdmWatch3": [
+      {
+        "url": "assets/images/jdm-watch-3-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/jdm-watch-3-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/jdm-watch-3-1600w.jpg",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/jdm-watch-3.jpg",
+        "width": 2400
+      }
+    ],
+    "swissProductionPhoto": [
+      {
+        "url": "assets/images/swiss-production-photo-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/swiss-production-photo-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/swiss-production-photo.jpg",
+        "width": 1600
+      }
+    ],
+    "farEastPhoto": [
+      {
+        "url": "assets/images/far-east-photo-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/far-east-photo-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/far-east-photo-1600w.jpg",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/far-east-photo-2400w.jpg",
+        "width": 2400
+      },
+      {
+        "url": "assets/images/far-east-photo.jpg",
+        "width": 3509
+      }
+    ],
+    "movementPhoto": [
+      {
+        "url": "assets/images/movement-photo-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/movement-photo-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/movement-photo-1600w.jpg",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/movement-photo-2400w.jpg",
+        "width": 2400
+      },
+      {
+        "url": "assets/images/movement-photo.jpg",
+        "width": 3000
+      }
+    ],
+    "expertiseComponents": [
+      {
+        "url": "assets/images/roamer-components-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/roamer-components-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/roamer-components.jpg",
+        "width": 1080
+      }
+    ],
+    "buildingPhoto": [
+      {
+        "url": "assets/images/building-photo-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/building-photo-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/building-photo-1600w.jpg",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/building-photo-2400w.jpg",
+        "width": 2400
+      },
+      {
+        "url": "assets/images/building-photo.jpg",
+        "width": 5616
+      }
+    ],
+    "jacquesHero": [
+      {
+        "url": "assets/images/jacques-header-photo-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/jacques-header-photo-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/jacques-header-photo-1600w.jpg",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/jacques-header-photo-2400w.jpg",
+        "width": 2400
+      },
+      {
+        "url": "assets/images/jacques-header-photo.jpg",
+        "width": 3840
+      }
+    ],
+    "expertisePhoto": [
+      {
+        "url": "assets/images/roamer-components-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/roamer-components-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/roamer-components.jpg",
+        "width": 1080
+      }
+    ],
+    "jacquesHeaderPhoto": [
+      {
+        "url": "assets/images/jacques-header-photo-480w.jpg",
+        "width": 480
+      },
+      {
+        "url": "assets/images/jacques-header-photo-960w.jpg",
+        "width": 960
+      },
+      {
+        "url": "assets/images/jacques-header-photo-1600w.jpg",
+        "width": 1600
+      },
+      {
+        "url": "assets/images/jacques-header-photo-2400w.jpg",
+        "width": 2400
+      },
+      {
+        "url": "assets/images/jacques-header-photo.jpg",
+        "width": 3840
+      }
+    ]
+  }
+}

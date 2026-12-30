@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<symbol id="icon-01" viewBox="0 0 24 24">
+<path d="M4 6h16M4 12h16M4 18h16"/>
+</symbol>
+<symbol id="icon-02" viewBox="0 0 24 24">
+<rect x="3" y="5" width="18" height="14" rx="1"/>
+<path d="m3 6 9 7 9-7"/>
+</symbol>
+<symbol id="icon-03" viewBox="0 0 24 24">
+<path d="m6 9 6 6 6-6"/>
+</symbol>
+<symbol id="icon-04" viewBox="0 0 24 24">
+<path d="m6 6 12 12M6 18 18 6"/>
+</symbol>
+<symbol id="icon-05" viewBox="0 0 24 24">
+<path d="M8 5v14M16 5v14"/>
+</symbol>
+<symbol id="icon-06" viewBox="0 0 24 24">
+<path d="m8 4 12 8-12 8z"/>
+</symbol>
+<symbol id="icon-07" viewBox="0 0 24 24">
+<path d="M19 12H5m6-6-6 6 6 6"/>
+</symbol>
+<symbol id="icon-08" viewBox="0 0 24 24">
+<path d="M5 12h14m-6-6 6 6-6 6"/>
+</symbol>
+<symbol id="icon-09" viewBox="0 0 24 24">
+<path d="m4 16 12-12 4 4-12 12-5 1 1-5Z"/>
+<path d="m14 6 4 4M4 16l4 4"/>
+</symbol>
+<symbol id="icon-10" viewBox="0 0 24 24">
+<circle cx="12" cy="12" r="7.5"/>
+<circle cx="12" cy="12" r="2.5"/>
+<path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.5 2.5m11 11L20 20M4 20l2.5-2.5m11-11L20 4"/>
+</symbol>
+<symbol id="icon-11" viewBox="0 0 24 24">
+<path d="m12 2 8 3v6c0 5-8 11-8 11S4 16 4 11V5z"/>
+<path d="m8 11 3 3 5-6"/>
+</symbol>
+<symbol id="icon-12" viewBox="0 0 24 24">
+<path d="M4 4h7v7H4zm9 9h7v7h-7zM15 4h5v5M4 15v5h5"/>
+<path d="m15 9 5-5M4 20l5-5"/>
+</symbol>
+<symbol id="icon-13" viewBox="0 0 24 24">
+<circle cx="12" cy="12" r="10"/>
+<ellipse cx="12" cy="12" rx="4.5" ry="10"/>
+<path d="M2 12h20M4.2 6h15.6M4.2 18h15.6"/>
+</symbol>
+<symbol id="icon-14" viewBox="0 0 24 24">
+<path d="M4 13v-2a8 8 0 0 1 16 0v2M4 12H2v6h4v-6zm16 0h2v6h-4v-6zM20 18v2h-7"/>
+<path d="M11 19h3v2h-3z"/>
+</symbol>
+<symbol id="icon-15" viewBox="0 0 24 24">
+<path d="M7 17 18 6M7 6h11v11"/>
+</symbol>
+<symbol id="icon-16" viewBox="0 0 24 24">
+<rect x="3" y="3" width="18" height="18" rx="5"/>
+<circle cx="12" cy="12" r="4"/>
+<circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/>
+</symbol>
+<symbol id="icon-17" viewBox="0 0 24 24">
+<rect x="3" y="3" width="18" height="18" rx="1"/>
+<path d="M7 10v7m4 0v-7m0 3c0-4 6-4 6 0v4"/>
+<circle cx="7" cy="7" r="1" fill="currentColor" stroke="none"/>
+</symbol>
+<symbol id="icon-18" viewBox="0 0 24 24">
+<rect x="2" y="5" width="20" height="14" rx="4"/>
+<path d="m10 9 5 3-5 3z" fill="currentColor" stroke="none"/>
+</symbol>
+<symbol id="icon-19" viewBox="0 0 24 24">
+<path d="M12 19V5m-6 6 6-6 6 6"/>
+</symbol>
+<symbol id="icon-20" viewBox="0 0 20 21">
+            <path d="M15.2793 7.71101C15.539 7.45131 15.961 7.45131 16.2207 7.71101C16.4804 7.97071 16.4804 8.39272 16.2207 8.65242L10.4707 14.4024C10.211 14.6621 9.78902 14.6621 9.52932 14.4024L3.77932 8.65242L3.69436 8.54792C3.52385 8.28979 3.55205 7.93828 3.77932 7.71101C4.00659 7.48374 4.3581 7.45554 4.61623 7.62605L4.72073 7.71101L10 12.9903L15.2793 7.71101Z" fill="currentColor" stroke="currentColor" stroke-width="0.6" />
+          </symbol>
+</svg>
