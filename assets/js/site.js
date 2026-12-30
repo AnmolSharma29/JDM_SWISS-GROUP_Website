@@ -591,6 +591,41 @@ const assets={"walthamCraft":"assets/images/waltham-craft.jpg", "aignerProduct":
       layers.forEach(layer=>layer.style.setProperty('--shift',fullFrame?'0px':y.toFixed(2)+'px'));
     }
   }
+  // Smooth scrolling for every in-page link. #home is the header itself, which is pinned
+  // while scrolling, so "Back to top" has to scroll to the start of the page instead.
+  let scrollJob=null;
+  function stopScroll(){if(scrollJob)cancelAnimationFrame(scrollJob);scrollJob=null;}
+  function smoothScrollTo(target){
+    stopScroll();
+    const from=scrollY,margin=target?parseFloat(getComputedStyle(target).scrollMarginTop)||0:0;
+    // Measured on every frame, so photos loading on the way cannot shift the destination.
+    const destination=()=>target?Math.max(0,Math.min(document.documentElement.scrollHeight-innerHeight,scrollY+target.getBoundingClientRect().top-margin)):0;
+    const jump=y=>scrollTo({top:y,behavior:'instant'});
+    if(reduced.matches){jump(destination());return;}
+    const duration=Math.min(1400,Math.max(500,350+Math.abs(destination()-from)*.18));
+    let start=null;
+    const step=now=>{
+      if(start===null)start=now;
+      const t=Math.min(1,(now-start)/duration),eased=t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+      jump(from+(destination()-from)*eased);
+      scrollJob=t<1?requestAnimationFrame(step):null;
+    };
+    scrollJob=requestAnimationFrame(step);
+  }
+  // Let visitors take over at any moment.
+  for(const type of ['wheel','touchstart','pointerdown','keydown'])addEventListener(type,stopScroll,{passive:true});
+  document.addEventListener('click',event=>{
+    if(!standalone||event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+    const link=event.target.closest('a[href^="#"]');if(!link)return;
+    const id=decodeURIComponent(link.hash.slice(1)),toTop=!id||id==='home',target=toTop?null:document.getElementById(id);
+    if(!toTop&&!target)return;
+    event.preventDefault();
+    history.pushState(null,'',toTop?location.pathname+location.search:'#'+id);
+    const focusTarget=target||$('#main');
+    if(!focusTarget.hasAttribute('tabindex')){focusTarget.tabIndex=-1;focusTarget.style.outline='none';}
+    focusTarget.focus({preventScroll:true});
+    smoothScrollTo(target);
+  });
   function schedule(){if(!scheduled){scheduled=true;requestAnimationFrame(paint);}}
   addEventListener('message',event=>{const data=event.data;if(event.source!==parent||data?.type!=='jdm-viewport'||!Number.isFinite(data.top)||!Number.isFinite(data.height)||data.height<=0||data.height>20000)return;viewport={top:data.top,height:data.height};schedule();});
   reduced.addEventListener('change',schedule);addEventListener('resize',()=>{if(standalone)viewport.height=innerHeight;schedule();},{passive:true});
