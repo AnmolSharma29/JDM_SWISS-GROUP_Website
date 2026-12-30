@@ -335,7 +335,12 @@ const assets={"walthamCraft":"assets/images/waltham-craft.jpg", "aignerProduct":
   $('#expertise-photo-prev').addEventListener('click',()=>showExpertisePhoto(expertiseIndex-1));
   $('#expertise-photo-next').addEventListener('click',()=>showExpertisePhoto(expertiseIndex+1));
   requestExpertisePhoto();
-  setInterval(()=>{if(!document.hidden&&!reduced.matches&&!$('#expertise-photo-frame').classList.contains('is-dragging'))showExpertisePhoto(expertiseIndex+1);},3000);
+  // The slideshow only runs while its section is on screen, and restarts its 3s wait on entry.
+  let expertiseTimer=null;
+  new IntersectionObserver(([entry])=>{
+    clearInterval(expertiseTimer);expertiseTimer=null;
+    if(entry.isIntersecting)expertiseTimer=setInterval(()=>{if(!document.hidden&&!reduced.matches&&!$('#expertise-photo-frame').classList.contains('is-dragging'))showExpertisePhoto(expertiseIndex+1);},3000);
+  },{threshold:.25}).observe($('#expertise-photo-frame'));
   addEventListener('message',event=>{
     if(event.source!==parent||event.data?.type!=='jdm-expertise-source'||assets.expertiseComponents)return;
     const blob=event.data.blob;if(!(blob instanceof Blob)||blob.type!=='image/jpeg'||blob.size>16*1024*1024)return;
@@ -483,7 +488,8 @@ const assets={"walthamCraft":"assets/images/waltham-craft.jpg", "aignerProduct":
   document.addEventListener('keydown',event=>{if(event.key==='Escape'){if(openMenu){closeMenu(true);}else if(header.classList.contains('mobile-nav-open')){header.classList.remove('mobile-nav-open');$('#mobile-toggle').setAttribute('aria-expanded','false');$('#mobile-toggle').focus({preventScroll:true});}}});
   document.addEventListener('focusin',event=>{if(openMenu&&!header.contains(event.target))closeMenu();});
   matchMedia('(max-width:760px)').addEventListener('change',()=>{closeMenu();header.classList.remove('mobile-nav-open');$('#mobile-toggle').setAttribute('aria-expanded','false');});
-  let viewport={top:0,height:800},scheduled=false;
+  let viewport={top:0,height:innerHeight},scheduled=false;
+  const standalone=parent===window;
   const scenes=$$('.scene');
   const companyReveals=$$('[data-company-reveal]'),companyCounts=$$('[data-count]');
   const countJobs=new Map();
@@ -512,12 +518,12 @@ const assets={"walthamCraft":"assets/images/waltham-craft.jpg", "aignerProduct":
     for(const el of companyReveals){
       if(el.classList.contains('is-revealed'))continue;
       const rect=el.getBoundingClientRect(),top=viewport.top+rect.top;
-      if(reduced.matches||(top<viewport.height*.91&&top+rect.height>0))el.classList.add('is-revealed');
+      if(reduced.matches||(top<viewport.height*.85&&top+rect.height>0))el.classList.add('is-revealed');
     }
     for(const el of companyCounts){
       if(el.dataset.countStarted)continue;
       const rect=el.getBoundingClientRect(),top=viewport.top+rect.top;
-      if(reduced.matches||(top<viewport.height*.91&&top+rect.height>0))startCount(el);
+      if(reduced.matches||(top<viewport.height*.85&&top+rect.height>0))startCount(el);
     }
   }
   const networkRegions={
@@ -542,9 +548,11 @@ const assets={"walthamCraft":"assets/images/waltham-craft.jpg", "aignerProduct":
   function paint(){
     scheduled=false;
     const headerOffset=innerWidth<=760?0:108;
-    const pinned=-viewport.top>headerOffset;
-    const headerShift=pinned?Math.max(0,-viewport.top):0;
-    header.style.setProperty('--header-shift',headerShift+'px');
+    const pageTop=viewport.top-(standalone?scrollY:0);
+    const pinned=-pageTop>headerOffset;
+    const headerShift=pinned?Math.max(0,-pageTop):0;
+    header.style.position=standalone&&pinned?'fixed':'';
+    header.style.setProperty('--header-shift',(standalone?0:headerShift)+'px');
     header.style.setProperty('--visible-height',viewport.height+'px');
     header.classList.toggle('is-pinned',pinned);
     updateCompanyMotion();
@@ -566,7 +574,7 @@ const assets={"walthamCraft":"assets/images/waltham-craft.jpg", "aignerProduct":
     if(viewport.top+farEastPhoto.parentElement.getBoundingClientRect().top<viewport.height+900)requestFarEast();
     if(viewport.top+swissProductionPhoto.parentElement.getBoundingClientRect().top<viewport.height+900)requestSwissProduction();
     if(viewport.top+$('#contact').getBoundingClientRect().top<viewport.height+900)requestBuilding();
-    if(viewport.top+$('#organisation').getBoundingClientRect().top<viewport.height+1200)requestOrgLogos();
+    if($('#organisation')&&viewport.top+$('#organisation').getBoundingClientRect().top<viewport.height+1200)requestOrgLogos();
     const mobile=innerWidth<=600,compact=innerWidth<=1000;
     for(const scene of scenes){const layers=scene.querySelectorAll('.parallax-layer');if(!layers.length)continue;
       // Move contained media as a complete frame so every component stays visible.
@@ -585,6 +593,7 @@ const assets={"walthamCraft":"assets/images/waltham-craft.jpg", "aignerProduct":
   }
   function schedule(){if(!scheduled){scheduled=true;requestAnimationFrame(paint);}}
   addEventListener('message',event=>{const data=event.data;if(event.source!==parent||data?.type!=='jdm-viewport'||!Number.isFinite(data.top)||!Number.isFinite(data.height)||data.height<=0||data.height>20000)return;viewport={top:data.top,height:data.height};schedule();});
-  reduced.addEventListener('change',schedule);addEventListener('resize',schedule,{passive:true});new ResizeObserver(schedule).observe(document.body);
+  reduced.addEventListener('change',schedule);addEventListener('resize',()=>{if(standalone)viewport.height=innerHeight;schedule();},{passive:true});
+  if(standalone)addEventListener('scroll',schedule,{passive:true});new ResizeObserver(schedule).observe(document.body);
   schedule();parent.postMessage({type:'jdm-viewport-ready'},'*');
 })();
